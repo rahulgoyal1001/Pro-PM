@@ -1,0 +1,419 @@
+{
+  "playbooks": [
+    {
+      "id": "acquisition-integration",
+      "title": "Acquisition Integration",
+      "summary": "Playbook for evaluating a potential acquisition from a product perspective and integrating the acquired product post-close. Covers due diligence through optimization. Use when your company is acquiring another product or company.",
+      "phases": 5,
+      "phase_titles": [
+        "Evaluate",
+        "Integration Planning",
+        "Announce & Stabilize",
+        "Integrate",
+        "Optimize"
+      ],
+      "deliverables": [
+        "Product due diligence report with integration feasibility and cost estimate",
+        "Detailed integration plan with milestones, owners, and resource requirements",
+        "Acquisition announced, teams connected, products stable"
+      ]
+    },
+    {
+      "id": "ai-feature-development",
+      "title": "AI Feature Development",
+      "summary": "Specialized playbook for developing AI/ML-powered features, covering the unique requirements of data assessment, model selection, evaluation design, and iterative improvement. Use whenever building features that rely on machine learning, LLMs, or intelligent automation.",
+      "phases": 6,
+      "phase_titles": [
+        "Opportunity Assessment",
+        "Data Assessment",
+        "Specification & Design",
+        "Build & Train",
+        "Evaluate",
+        "Iterate & Scale"
+      ],
+      "deliverables": [
+        "AI opportunity brief with approach recommendation and ethical assessment",
+        "Data assessment document with readiness plan and governance framework",
+        "AI feature PRD with UX design, technical architecture, and evaluation plan"
+      ]
+    },
+    {
+      "id": "annual-planning",
+      "title": "Annual Planning",
+      "summary": "Strategic planning process for setting the product direction, placing bets, allocating resources, and building the annual roadmap. Run this 6\u20138 weeks before the fiscal year begins.",
+      "phases": 5,
+      "phase_titles": [
+        "Strategic Assessment",
+        "Strategic Bets",
+        "Resource Allocation",
+        "Annual Roadmap",
+        "Alignment & Communication"
+      ],
+      "deliverables": [
+        "Strategic assessment document with market position analysis",
+        "Strategic bets document with rationale, scenarios, and ranking",
+        "Resource allocation plan with headcount, budget, and hiring timeline"
+      ]
+    },
+    {
+      "id": "board-review-prep",
+      "title": "Board Review Prep",
+      "summary": "Playbook for preparing and delivering an effective board of directors product review. Covers metrics assembly, narrative construction, deck creation, rehearsal, and presentation. Use 3\u20134 weeks before each board meeting.",
+      "phases": 5,
+      "phase_titles": [
+        "Metrics Assembly",
+        "Narrative Construction",
+        "Deck Creation",
+        "Rehearse",
+        "Present & Follow-up"
+      ],
+      "deliverables": [
+        "Validated metrics package with visualizations and comparisons",
+        "Board narrative document with executive summary",
+        "Board-ready presentation deck"
+      ]
+    },
+    {
+      "id": "competitive-response",
+      "title": "Competitive Response",
+      "summary": "Playbook for responding to competitive moves\u2014new product launches, pricing changes, acquisitions, or messaging shifts. Use when a competitor action requires a coordinated product or GTM response.",
+      "phases": 5,
+      "phase_titles": [
+        "Detect",
+        "Analyze",
+        "Options Development",
+        "Decide",
+        "Execute"
+      ],
+      "deliverables": [
+        "Competitive signal brief with verified facts and initial urgency assessment",
+        "Competitive analysis document with impact assessment",
+        "Options matrix with recommendations"
+      ]
+    },
+    {
+      "id": "cross-functional-alignment",
+      "title": "Cross-Functional Alignment",
+      "summary": "Playbook for identifying, resolving, and sustaining alignment across cross-functional teams. Use when teams are working at cross-purposes, handoffs are failing, or strategic initiatives require tight coordination across functions.",
+      "phases": 5,
+      "phase_titles": [
+        "Identify Gaps",
+        "Map Dependencies",
+        "Alignment Plan",
+        "Execute",
+        "Sustain"
+      ],
+      "deliverables": [
+        "Alignment gap analysis with impact assessment",
+        "Cross-functional dependency map with RACI and decision rights",
+        "Alignment action plan with owners, timelines, and success metrics"
+      ]
+    },
+    {
+      "id": "customer-advisory-board",
+      "title": "Customer Advisory Board",
+      "summary": "Playbook for creating and operating a Customer Advisory Board (CAB)\u2014a structured forum for gathering strategic customer input, validating product direction, and deepening key customer relationships.",
+      "phases": 5,
+      "phase_titles": [
+        "Design",
+        "Recruit",
+        "Launch",
+        "Run",
+        "Evolve"
+      ],
+      "deliverables": [
+        "CAB charter, member criteria, and operational plan",
+        "Enrolled CAB members with signed charter agreements",
+        "Successful inaugural meeting with positive member feedback"
+      ]
+    },
+    {
+      "id": "customer-escalation",
+      "title": "Customer Escalation",
+      "summary": "Structured process for handling customer escalations from initial triage through systemic fix. Use whenever a customer issue is escalated beyond normal support channels\u2014typically involving revenue risk, executive attention, or product-level decisions.",
+      "phases": 5,
+      "phase_titles": [
+        "Triage",
+        "Investigate",
+        "Respond",
+        "Follow-up",
+        "Systemic Fix"
+      ],
+      "deliverables": [
+        "Triage assessment with severity, impact, and response team",
+        "Root cause analysis with fix options and estimated timelines",
+        "Issue resolved or mitigated with customer acknowledgment"
+      ]
+    },
+    {
+      "id": "enterprise-deal-support",
+      "title": "Enterprise Deal Support",
+      "summary": "Playbook for PM involvement in large enterprise deals\u2014from discovery through close. Defines when PM should engage, what value PM brings, and how to support sales without derailing product priorities.",
+      "phases": 5,
+      "phase_titles": [
+        "Discovery",
+        "Qualification",
+        "Solution Design",
+        "Proposal & Negotiation",
+        "Close & Transition"
+      ],
+      "deliverables": [
+        "Discovery summary with requirements mapping and gap analysis",
+        "Deal qualification assessment with recommended engagement level",
+        "Solution design document, tailored demo, and POC plan (if applicable)"
+      ]
+    },
+    {
+      "id": "incident-response",
+      "title": "Incident Response",
+      "summary": "Playbook for managing production incidents from detection through resolution and retrospective. Use for any outage, degradation, security incident, or data issue affecting customers.",
+      "phases": 5,
+      "phase_titles": [
+        "Detect",
+        "Assess",
+        "Communicate",
+        "Resolve",
+        "Retrospective"
+      ],
+      "deliverables": [
+        "Incident declared with severity, team assembled, timeline started",
+        "Impact assessment and response approach decided",
+        "Stakeholders informed with regular, transparent updates"
+      ]
+    },
+    {
+      "id": "market-expansion",
+      "title": "Market Expansion",
+      "summary": "Playbook for entering a new market\u2014whether a new geography, vertical, segment, or use case. Covers research through scaling. Use when expanding beyond your current served market.",
+      "phases": 5,
+      "phase_titles": [
+        "Market Research",
+        "Entry Strategy",
+        "MVP Launch",
+        "Market Launch",
+        "Scale"
+      ],
+      "deliverables": [
+        "Market research document with sizing, competitive map, and gap analysis",
+        "Market entry plan with go-to-market strategy and financial model",
+        "MVP live with design partners; initial feedback and iterations"
+      ]
+    },
+    {
+      "id": "new-feature-lifecycle",
+      "title": "New Feature Lifecycle",
+      "summary": "End-to-end playbook for taking a feature from raw idea through discovery, definition, build, launch, and measurement. Use this whenever a new feature enters the pipeline\u2014whether sourced from customers, internal teams, or strategic bets.",
+      "phases": 6,
+      "phase_titles": [
+        "Idea Capture & Prioritization",
+        "Discovery",
+        "Define",
+        "Build",
+        "Launch",
+        "Measure & Iterate"
+      ],
+      "deliverables": [
+        "Prioritized idea brief with evidence and initial score",
+        "Discovery brief with user insights, competitive context, and feasibility assessment",
+        "Approved PRD, design specs, user stories, and measurement plan"
+      ]
+    },
+    {
+      "id": "new-market-pricing",
+      "title": "New Market Pricing",
+      "summary": "Playbook for developing pricing and packaging strategy for entering a new market\u2014whether a new geography, vertical, customer segment, or product line. Use when existing pricing doesn't fit the new market context.",
+      "phases": 5,
+      "phase_titles": [
+        "Market Research",
+        "Pricing Model Design",
+        "Packaging",
+        "Market Test",
+        "Launch & Monitor"
+      ],
+      "deliverables": [
+        "Market pricing research document with competitive analysis and WTP data",
+        "Recommended pricing model with revenue projections",
+        "Complete packaging structure with pricing page and sales tools"
+      ]
+    },
+    {
+      "id": "new-pm-onboarding",
+      "title": "New PM Onboarding",
+      "summary": "Structured 90-day onboarding playbook for new product managers joining the team. Covers context setup, product ramp, stakeholder relationships, and first deliverables. Use whenever a new PM joins\u2014whether junior or senior.",
+      "phases": 4,
+      "phase_titles": [
+        "Context Setup (Days 1\u201314)",
+        "Product Deep Dive (Days 15\u201330)",
+        "Stakeholder Integration (Days 15\u201345)",
+        "First 90-Day Delivery (Days 30\u201390)"
+      ],
+      "deliverables": [
+        "New PM has working knowledge of product, market, and tools",
+        "PM can articulate product value prop, technical constraints, and user needs",
+        "Stakeholder map complete; relationships initiated with all key partners"
+      ]
+    },
+    {
+      "id": "platform-api-launch",
+      "title": "Platform & API Launch",
+      "summary": "Playbook for launching a platform, API, or developer-facing product. Covers the unique requirements of API design, documentation, beta programs, GA launch, and ecosystem building.",
+      "phases": 5,
+      "phase_titles": [
+        "Design",
+        "Documentation",
+        "Beta Program",
+        "General Availability",
+        "Ecosystem Development"
+      ],
+      "deliverables": [
+        "API specification (OpenAPI/GraphQL schema), DX design document, and auth model",
+        "Complete developer documentation and portal",
+        "Beta feedback report, API refinements, and beta case studies"
+      ]
+    },
+    {
+      "id": "pm-team-scaling",
+      "title": "PM Team Scaling",
+      "summary": "Playbook for scaling a product management team from assessment through hiring, onboarding, development, and organizational design. Use when growing the PM function to match company growth.",
+      "phases": 5,
+      "phase_titles": [
+        "Assess",
+        "Hire",
+        "Onboard",
+        "Develop",
+        "Scale the Function"
+      ],
+      "deliverables": [
+        "PM team assessment with hiring plan and organizational design",
+        "Offers accepted for planned PM hires",
+        "New PMs onboarded and productive within their product areas"
+      ]
+    },
+    {
+      "id": "pricing-packaging-change",
+      "title": "Pricing & Packaging Change",
+      "summary": "End-to-end playbook for evaluating, designing, aligning on, rolling out, and monitoring changes to product pricing or packaging. Use for any pricing change\u2014from minor tier adjustments to full model overhauls.",
+      "phases": 6,
+      "phase_titles": [
+        "Signal Detection",
+        "Analysis & Research",
+        "Model Design",
+        "Alignment",
+        "Rollout",
+        "Monitor & Optimize"
+      ],
+      "deliverables": [
+        "Pricing signal brief with data and initial hypothesis",
+        "Pricing research document with willingness-to-pay data and segmentation",
+        "Recommended pricing model with revenue projections and migration plan"
+      ]
+    },
+    {
+      "id": "product-launch",
+      "title": "Product Launch",
+      "summary": "Comprehensive launch playbook for coordinating readiness, GTM activities, communications, the launch event itself, and post-launch monitoring. Use for any launch larger than a minor feature update.",
+      "phases": 5,
+      "phase_titles": [
+        "Readiness",
+        "GTM Preparation",
+        "Communications",
+        "Launch Execution",
+        "Post-Launch"
+      ],
+      "deliverables": [
+        "Signed-off launch readiness checklist with rollback plan",
+        "Complete GTM package ready for execution",
+        "All communications drafted, reviewed, and scheduled"
+      ]
+    },
+    {
+      "id": "product-market-fit-search",
+      "title": "Product-Market Fit Search",
+      "summary": "Iterative playbook for finding product-market fit in a new product or segment. Covers hypothesis formation, rapid testing, measurement, and validation. Use for early-stage products, new product lines, or entering new markets where PMF is not yet established.",
+      "phases": 5,
+      "phase_titles": [
+        "Hypothesize",
+        "Test",
+        "Measure",
+        "Iterate",
+        "Validate"
+      ],
+      "deliverables": [
+        "Documented hypothesis with ranked assumptions and experiment design",
+        "Experiment results with data supporting or contradicting hypothesis",
+        "PMF scorecard with metrics, segment analysis, and recommendation"
+      ]
+    },
+    {
+      "id": "product-sunset",
+      "title": "Product Sunset",
+      "summary": "Structured process for responsibly discontinuing a product or feature. Covers the decision, stakeholder and customer communication, migration support, and technical shutdown. Use when a product, major feature, or service is being retired.",
+      "phases": 4,
+      "phase_titles": [
+        "Decision & Planning",
+        "Communication",
+        "Migration Support",
+        "Shutdown"
+      ],
+      "deliverables": [
+        "Sunset decision document with rationale, timeline, and migration plan",
+        "All stakeholders informed with clear timeline and migration options",
+        "Majority of customers migrated with at-risk accounts actively managed"
+      ]
+    },
+    {
+      "id": "quarterly-planning",
+      "title": "Quarterly Planning",
+      "summary": "Structured process for reviewing the prior quarter, setting OKRs, building the roadmap, aligning stakeholders, and committing to deliverables. Run this 2\u20134 weeks before each quarter begins.",
+      "phases": 5,
+      "phase_titles": [
+        "Review",
+        "OKR Setting",
+        "Roadmap Construction",
+        "Stakeholder Alignment",
+        "Commit & Kickoff"
+      ],
+      "deliverables": [
+        "Quarter-in-review document with metrics, learnings, and carry-overs",
+        "Finalized product OKRs with ownership and measurement plan",
+        "Quarterly roadmap with initiatives, owners, milestones, and dependencies"
+      ]
+    },
+    {
+      "id": "stakeholder-onboarding",
+      "title": "Stakeholder Onboarding",
+      "summary": "Playbook for systematically building relationships with key stakeholders\u2014whether you're new to a role, starting a new initiative, or resetting relationships. Covers gathering context, building personas, planning engagement, initial meetings, and ongoing nurturing.",
+      "phases": 5,
+      "phase_titles": [
+        "Gather Context",
+        "Build Stakeholder Personas",
+        "Plan Engagement",
+        "Initial Meetings",
+        "Nurture & Maintain"
+      ],
+      "deliverables": [
+        "Comprehensive stakeholder list with initial context",
+        "Stakeholder persona map with engagement strategy per person",
+        "Engagement plan with scheduled meetings and prepared agendas"
+      ]
+    },
+    {
+      "id": "strategic-pivot",
+      "title": "Strategic Pivot",
+      "summary": "Playbook for evaluating signals that suggest a strategic change is needed, analyzing options, making the decision, and executing the transition. Use when market shifts, performance data, or new opportunities suggest the current strategy may no longer be optimal.",
+      "phases": 5,
+      "phase_titles": [
+        "Signal Recognition",
+        "Deep Analysis",
+        "Options Development",
+        "Decision",
+        "Transition Execution"
+      ],
+      "deliverables": [
+        "Signal assessment document with data, trends, and initial hypothesis",
+        "Strategic analysis document with root causes and landscape assessment",
+        "Options framework with financial models and recommendations"
+      ]
+    }
+  ]
+}

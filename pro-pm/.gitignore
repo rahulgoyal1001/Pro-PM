@@ -1,0 +1,22 @@
+# Local context — do not commit real company data
+context/people/*/
+!context/people/_*/
+context/products/*/
+!context/products/_template/
+context/initiatives/*.md
+!context/initiatives/_template.md
+
+# Generated work
+artifacts/**/*
+!artifacts/.gitkeep
+
+# Secrets
+.env
+.env.*
+**/secrets.*
+**/*credentials*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

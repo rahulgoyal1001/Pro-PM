@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pro PM — Product OS for AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="site-bg" aria-hidden="true"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <header class="global-header">
+    <a class="brand" href="#home" data-route="home" aria-label="Pro PM home">
+      <svg class="logo" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect x="2" y="2" width="44" height="44" rx="12" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M14 32V16h6c4.5 0 7.5 2.5 7.5 6.5S24.5 29 20 29h-2v3h-4zm2-7h3c2 0 3.2-1 3.2-2.8S19 20 17 20h-3v5z" fill="currentColor"/>
+        <path d="M28 32V16h9v3h-5v5h4c3.8 0 6 2 6 5.3S39.8 32 36 32H28zm2-10h4c1.8 0 2.8-.9 2.8-2.3S34.8 17 33 17h-3v5z" fill="currentColor"/>
+      </svg>
+      <span class="brand-wordmark">Pro PM</span>
+    </a>
+    <nav class="global-nav">
+      <button type="button" class="nav-link" data-route="home">Home</button>
+      <button type="button" class="nav-link" data-route="install">Install</button>
+      <button type="button" class="nav-link" data-route="console">Console</button>
+    </nav>
+    <p class="header-credit">by <a class="author-link" href="https://www.linkedin.com/in/rahul-goyal25/" target="_blank" rel="noopener noreferrer">Rahul Goyal</a></p>
+  </header>
+
+  <!-- HOME / MARKETING -->
+  <div id="home-page" class="home-page">
+    <section class="hero">
+      <div class="tag-marquee" aria-hidden="true">
+        <div class="tag-track">
+          <span>PRDs in one shot</span><span>328 skills</span><span>Zero setup forms</span>
+          <span>Cursor · Claude · Codex</span><span>Staff-level drafts</span><span>23 playbooks</span>
+          <span>PRDs in one shot</span><span>328 skills</span><span>Zero setup forms</span>
+          <span>Cursor · Claude · Codex</span><span>Staff-level drafts</span><span>23 playbooks</span>
+        </div>
+      </div>
+
+      <p class="hero-kicker">Open-source Product OS</p>
+      <h1 class="hero-headline">
+        Your AI ships<br />
+        <em>like a senior PM.</em>
+      </h1>
+      <p class="hero-sub">
+        Pro PM routes every ask to the right skill, agent, or playbook — in your IDE and this console.
+        No learning 300 file names. No empty context gatekeeping.
+      </p>
+
+      <div class="hero-cta-row">
+        <button type="button" class="btn btn-primary btn-lg" data-route="install">Get started</button>
+        <button type="button" class="btn btn-secondary btn-lg" data-route="console">Open console</button>
+      </div>
+
+      <ol class="journey-strip" aria-label="How Pro PM works">
+        <li><span class="journey-num">1</span><strong>Install</strong><span>Clone repo &amp; start this console</span></li>
+        <li><span class="journey-num">2</span><strong>Wire IDE</strong><span>Copy commands into Cursor or Claude</span></li>
+        <li><span class="journey-num">3</span><strong>Ship work</strong><span>PRDs, roadmaps &amp; playbooks in chat</span></li>
+      </ol>
+
+      <div class="hero-stats" id="hero-stats">
+        <div><strong data-stat="skills">—</strong><span>Skills</span></div>
+        <div><strong data-stat="agents">—</strong><span>Agents</span></div>
+        <div><strong data-stat="playbooks">—</strong><span>Playbooks</span></div>
+        <div><strong data-stat="frameworks">—</strong><span>Frameworks</span></div>
+      </div>
+    </section>
+
+    <section class="pillars">
+      <article class="pillar">
+        <span class="pillar-tag">Instant output</span>
+        <h2>First reply = deliverable</h2>
+        <p>PRDs, roadmap narratives, exec updates, launch plans — complete drafts with labeled assumptions, not intake forms.</p>
+      </article>
+      <article class="pillar">
+        <span class="pillar-tag">One brain</span>
+        <h2>IDE + browser, same harness</h2>
+        <p>Wire once in Cursor, Claude Code, or Codex. Context lives in <code>pro-pm/context/</code> for every surface.</p>
+      </article>
+      <article class="pillar">
+        <span class="pillar-tag">Plain English in</span>
+        <h2>Router decides the path</h2>
+        <p>You never pick skill IDs. Pro PM reads <code>router.md</code> and pulls the right playbook or template on demand.</p>
+      </article>
+    </section>
+
+    <section class="quote-band">
+      <p class="quote-kicker">The future of PM work</p>
+      <blockquote>
+        “Product sense is the only skill that will differentiate product people in the AI age.”
+      </blockquote>
+      <p class="quote-bridge">
+        Random ChatGPT threads won’t get you there. Pro PM is the operating system for that future — routed skills, playbooks, and context in your IDE every day, so PRDs, roadmaps, and launches ship with judgment built in.
+      </p>
+      <cite>— <a href="https://shreyasdoshi.substack.com/p/why-product-sense-is-the-only-product" target="_blank" rel="noopener noreferrer">Shreyas Doshi</a> <span class="cite-meta">(Stripe, Twitter, Google)</span></cite>
+    </section>
+
+    <!-- INSTALL GUIDE (on home) -->
+    <section id="install" class="install-section">
+      <div class="install-header">
+        <p class="label">Installation guide</p>
+        <h2 class="install-title">Set up Pro PM — step by step</h2>
+        <p class="install-lead" id="install-intro">
+          Clone from GitHub, start this server, wire your IDE with copy-paste commands, then command Pro PM.
+        </p>
+        <div class="install-cta-row">
+          <a class="btn btn-primary" href="#install-step-0">Start at step 1</a>
+          <button type="button" class="btn btn-secondary" data-route="console">Skip to console</button>
+          <a class="text-link" href="#install-faq">Troubleshooting</a>
+        </div>
+      </div>
+
+      <div class="install-before card-panel" id="install-before"></div>
+      <div class="install-roadmap card-panel" id="install-roadmap" aria-label="All setup steps"></div>
+
+      <div class="install-layout install-scroll">
+        <nav class="step-nav" id="step-nav" aria-label="Setup steps">
+          <p class="step-nav-label">On this page</p>
+          <a class="step-tab" href="#install-step-0"><span>01</span> Clone</a>
+          <a class="step-tab" href="#install-step-1"><span>02</span> Server</a>
+          <a class="step-tab" href="#install-step-2"><span>03</span> Open IDE</a>
+          <a class="step-tab" href="#install-step-3"><span>04</span> Harness</a>
+          <a class="step-tab" href="#install-step-4"><span>05</span> Wire</a>
+          <a class="step-tab" href="#install-step-5"><span>06</span> Launch</a>
+        </nav>
+
+        <div class="install-panel">
+          <div class="step-content">
+            <section class="wizard-step install-step-card" id="install-step-0" data-step="0">
+              <p class="step-badge">Step 1 of 6</p>
+              <h3 class="step-heading">Clone the repository</h3>
+              <p class="step-lead">Get the repo with <code>pro-pm/</code> and <code>pro-pm-console/</code> side by side.</p>
+              <div class="field-group">
+                <label for="repo-url">GitHub repo URL</label>
+                <input type="url" id="repo-url" class="field" placeholder="https://github.com/rahulgoyal1001/Pro-PM.git" />
+                <label for="clone-folder">Local folder name</label>
+                <input type="text" id="clone-folder" class="field" value="Pro-PM" />
+                <button type="button" class="btn btn-secondary btn-sm" id="save-repo-settings">Update clone commands</button>
+              </div>
+              <div id="install-clone-error"></div>
+              <div id="install-clone-steps" class="cmd-list"></div>
+              <div id="install-zip-path" class="cmd-list"></div>
+              <details class="fold">
+                <summary>Already have a project repo?</summary>
+                <div id="install-copy-only" class="cmd-list"></div>
+              </details>
+              <details class="fold">
+                <summary>Where is Terminal? (Mac &amp; Windows)</summary>
+                <div id="install-terminal-help" class="help-text"></div>
+              </details>
+            </section>
+
+            <section class="wizard-step install-step-card" id="install-step-1" data-step="1">
+              <p class="step-badge">Step 2 of 6</p>
+              <h3 class="step-heading">Start this console</h3>
+              <p class="step-lead">Run the local server so this page can read your harness and save context.</p>
+              <div id="install-server-step" class="cmd-list"></div>
+              <div id="harness-status"></div>
+            </section>
+
+            <section class="wizard-step install-step-card" id="install-step-2" data-step="2">
+              <p class="step-badge">Step 3 of 6</p>
+              <h3 class="step-heading">Open the repo in your IDE</h3>
+              <p class="step-lead">Open the <strong>repository root</strong> (folder containing <code>pro-pm/</code>).</p>
+              <div id="install-ide-open" class="cmd-list"></div>
+              <ul class="checklist">
+                <li>Cursor / VS Code → <strong>File → Open Folder</strong></li>
+                <li>Claude Code → <code>cd</code> to root, then <code>claude</code></li>
+              </ul>
+            </section>
+
+            <section class="wizard-step install-step-card" id="install-step-3" data-step="3">
+              <p class="step-badge">Step 4 of 6</p>
+              <h3 class="step-heading">Choose your IDE</h3>
+              <div class="harness-grid">
+                <button type="button" class="harness-opt selected" data-harness="claude-code"><strong>Claude Code</strong><span>CLAUDE.md</span></button>
+                <button type="button" class="harness-opt" data-harness="cursor"><strong>Cursor</strong><span>.cursorrules</span></button>
+                <button type="button" class="harness-opt" data-harness="codex"><strong>Codex</strong><span>AGENTS.md</span></button>
+                <button type="button" class="harness-opt" data-harness="windsurf"><strong>Windsurf</strong><span>.windsurfrules</span></button>
+              </div>
+            </section>
+
+            <section class="wizard-step install-step-card" id="install-step-4" data-step="4">
+              <p class="step-badge">Step 5 of 6</p>
+              <h3 class="step-heading">Wire <span class="harness-name">Claude Code</span></h3>
+              <p class="step-lead">Run in your IDE terminal from repo root. Copy each block.</p>
+              <div id="wire-steps" class="cmd-list"></div>
+              <div class="cmd-block-wrap">
+                <div class="cmd-block-head">
+                  <span>Pro PM block</span>
+                  <button type="button" class="btn btn-ghost btn-sm" id="copy-block-wizard">Copy</button>
+                </div>
+                <pre id="block-preview" class="cmd-block"></pre>
+              </div>
+              <label class="check-row">
+                <input type="checkbox" id="ide-connected-check" />
+                <span>Commands done + block pasted</span>
+              </label>
+            </section>
+
+            <section class="wizard-step install-step-card" id="install-step-5" data-step="5">
+              <p class="step-badge">Step 6 of 6</p>
+              <h3 class="step-heading">Verify &amp; launch</h3>
+              <div class="verify-box">
+                <h4>Test in IDE</h4>
+                <p class="fine" id="verify-note"></p>
+                <ul id="verify-prompts" class="verify-prompts"></ul>
+              </div>
+              <div class="field-group">
+                <h4>Console chat (optional)</h4>
+                <label for="api-key-input">Anthropic API key</label>
+                <input type="password" id="api-key-input" class="field" placeholder="sk-ant-api03-…" autocomplete="off" />
+                <div id="api-key-error"></div>
+                <button type="button" class="btn btn-secondary" id="save-api-key">Save &amp; test</button>
+              </div>
+              <div class="form-grid">
+                <div class="form-card">
+                  <h4>Profile</h4>
+                  <input type="text" id="w-name" class="field" placeholder="Name" />
+                  <input type="text" id="w-role" class="field" placeholder="Role" />
+                  <input type="text" id="w-domain" class="field" placeholder="Domain" />
+                </div>
+                <div class="form-card">
+                  <h4>Company</h4>
+                  <input type="text" id="w-co-name" class="field" placeholder="Company" />
+                  <select id="w-co-stage" class="field">
+                    <option value="">Stage</option>
+                    <option value="seed">Seed</option>
+                    <option value="growth">Growth</option>
+                    <option value="scale-up">Scale-up</option>
+                    <option value="enterprise">Enterprise</option>
+                  </select>
+                  <textarea id="w-co-mission" class="field" rows="2" placeholder="Mission"></textarea>
+                </div>
+              </div>
+              <div id="context-wizard-error"></div>
+              <button type="button" class="btn btn-secondary" id="save-context-wizard">Save context</button>
+              <div class="step-foot">
+                <button type="button" class="btn btn-primary btn-lg" id="finish-setup">Enter command center →</button>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+
+      <section id="install-faq" class="install-faq card-panel">
+        <h3 class="faq-title">Troubleshooting</h3>
+        <p class="fine">Common blockers and fixes — always available, even if the server is offline.</p>
+        <div id="faq-list" class="faq-list">
+          <details class="faq-item"><summary>I don't see pro-pm/ after cloning</summary><p>You may have opened the wrong folder. The repo root must list both pro-pm and pro-pm-console. Re-download or clone again.</p></details>
+          <details class="faq-item"><summary>localhost:3847 won't load</summary><p>The server is not running. In Terminal, cd into the cloned repo, then run: <code>cd pro-pm-console && python3 server.py</code>. Keep that window open.</p></details>
+          <details class="faq-item"><summary>python3: command not found</summary><p>Install Python 3 from python.org (check Add to PATH on Windows). Then retry the server command.</p></details>
+          <details class="faq-item"><summary>I opened pro-pm/ instead of the repo root</summary><p>Close the IDE and use File → Open Folder on the parent folder that contains pro-pm/ (one level up).</p></details>
+          <details class="faq-item"><summary>AI asks me to fill 10 context files first</summary><p>Pro PM is not wired. Redo step 5: copy system-prompt + paste the Pro PM block. Restart the IDE chat.</p></details>
+          <details class="faq-item"><summary>cp: No such file or directory</summary><p>Terminal is not in the repo root. Run <code>cd</code> to your clone first, then <code>ls</code> — you must see pro-pm listed.</p></details>
+          <details class="faq-item"><summary>Can I use Pro PM without this website?</summary><p>Yes. Steps 1, 3, 4, 5 are enough for IDE-only. This console adds forms and optional browser chat.</p></details>
+          <details class="faq-item"><summary>Where is my API key stored?</summary><p>Locally in pro-pm-console/.pro-pm-console.json on your machine — not uploaded to GitHub.</p></details>
+        </div>
+        <div id="glossary-list" class="glossary-list"></div>
+      </section>
+    </section>
+
+    <footer class="home-footer">
+      <span>Pro PM Console</span>
+      <span>Built by <a class="author-link" href="https://www.linkedin.com/in/rahul-goyal25/" target="_blank" rel="noopener noreferrer">Rahul Goyal</a></span>
+      <button type="button" class="text-btn" data-route="console">Go to console →</button>
+    </footer>
+  </div>
+
+  <!-- APP CONSOLE -->
+  <div id="app-shell" class="app-layout hidden">
+    <aside class="app-sidebar">
+      <a class="brand compact" href="#home" data-route="home" aria-label="Pro PM home">
+        <svg class="logo sm" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="44" height="44" rx="12" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M14 32V16h6c4.5 0 7.5 2.5 7.5 6.5S24.5 29 20 29h-2v3h-4zm2-7h3c2 0 3.2-1 3.2-2.8S19 20 17 20h-3v5z" fill="currentColor"/>
+          <path d="M28 32V16h9v3h-5v5h4c3.8 0 6 2 6 5.3S39.8 32 36 32H28zm2-10h4c1.8 0 2.8-.9 2.8-2.3S34.8 17 33 17h-3v5z" fill="currentColor"/>
+        </svg>
+        <span class="brand-wordmark">Pro PM</span>
+      </a>
+      <nav class="sidebar-nav">
+        <button type="button" class="nav-item" data-route="home">Home</button>
+        <button type="button" class="nav-item active" data-view="command">Command</button>
+        <button type="button" class="nav-item" data-view="context">Context</button>
+        <button type="button" class="nav-item" data-view="playbooks">Playbooks</button>
+        <button type="button" class="nav-item" data-view="configure">Setup</button>
+        <button type="button" class="nav-item" data-route="install">Install guide</button>
+      </nav>
+      <div class="sidebar-status">
+        <div id="pill-ide" class="status-line">IDE not connected</div>
+        <div id="pill-chat" class="status-line">Console AI off</div>
+      </div>
+      <div class="sidebar-stats" id="sidebar-stats"></div>
+      <button type="button" class="btn btn-ghost btn-block" id="clear-chat">Clear chat</button>
+    </aside>
+
+    <div class="app-main">
+      <section id="view-command" class="view active">
+        <header class="view-head">
+          <h1>Command</h1>
+          <p>PRDs, roadmaps, launches — full Pro PM routing.</p>
+        </header>
+        <div id="chat-global-error"></div>
+        <div class="chat-panel">
+          <div id="chat-messages" class="chat-thread"></div>
+          <form id="chat-form" class="chat-bar">
+            <textarea id="chat-input" rows="1" placeholder="Ask Pro PM anything…"></textarea>
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+          <div class="prompt-row" id="prompt-chips"></div>
+        </div>
+      </section>
+
+      <section id="view-context" class="view">
+        <header class="view-head"><h1>Context</h1><p>Saved to <code>pro-pm/context/</code></p></header>
+        <div id="profile-error"></div>
+        <div class="form-grid wide">
+          <div class="form-card">
+            <h3>Profile</h3>
+            <input type="text" id="c-name" class="field" placeholder="Name" />
+            <input type="text" id="c-role" class="field" placeholder="Role" />
+            <input type="text" id="c-domain" class="field" placeholder="Domain" />
+            <button type="button" class="btn btn-primary" id="save-profile">Save</button>
+          </div>
+          <div class="form-card">
+            <h3>Company</h3>
+            <input type="text" id="c-co-name" class="field" placeholder="Company" />
+            <select id="c-co-stage" class="field">
+              <option value="">Stage</option>
+              <option value="seed">Seed</option>
+              <option value="growth">Growth</option>
+              <option value="scale-up">Scale-up</option>
+              <option value="enterprise">Enterprise</option>
+            </select>
+            <textarea id="c-co-mission" class="field" rows="4" placeholder="Mission"></textarea>
+            <button type="button" class="btn btn-primary" id="save-company">Save</button>
+          </div>
+        </div>
+        <div id="company-error"></div>
+      </section>
+
+      <section id="view-playbooks" class="view">
+        <header class="view-head">
+          <h1>Playbooks</h1>
+          <p>23 end-to-end PM workflows. Each card explains what you get, then starts a guided run in chat.</p>
+        </header>
+        <div id="playbook-error"></div>
+        <div id="playbook-grid" class="playbook-grid"></div>
+      </section>
+
+      <section id="view-configure" class="view">
+        <header class="view-head"><h1>Setup</h1><p>Keys and IDE wiring.</p></header>
+        <div class="config-layout">
+          <div class="form-card">
+            <h3>IDE · <span id="config-harness-label">Claude Code</span></h3>
+            <label class="check-row"><input type="checkbox" id="config-ide-connected" /><span>IDE wired</span></label>
+            <button type="button" class="btn btn-secondary" id="config-copy-block">Copy Pro PM block</button>
+            <div id="config-instructions" class="cmd-list"></div>
+          </div>
+          <div class="form-card">
+            <h3>Console AI</h3>
+            <input type="password" id="config-api-key" class="field" placeholder="Anthropic API key" />
+            <div id="config-api-error"></div>
+            <button type="button" class="btn btn-primary" id="config-save-api">Save key</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div id="playbook-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="playbook-modal-title">
+    <div class="modal-backdrop" data-close-modal tabindex="-1"></div>
+    <div class="modal-card">
+      <header class="modal-head">
+        <h2 id="playbook-modal-title">Playbook</h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal aria-label="Close">Close</button>
+      </header>
+      <p id="playbook-modal-summary" class="playbook-modal-summary"></p>
+      <div id="playbook-modal-phases" class="playbook-modal-phases"></div>
+      <div id="playbook-modal-deliverables" class="playbook-modal-deliverables"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="playbook-modal-start">Start this playbook in chat</button>
+        <button type="button" class="btn btn-secondary" id="playbook-modal-copy">Copy full prompt</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/fallback-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
